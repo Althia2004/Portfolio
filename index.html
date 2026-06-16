@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Althia Grace P. Gimarino, a Computer Science student and developer building responsive web systems.">
+  <title>Althia Grace P. Gimarino | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Althia Grace home">
+        <span>AG</span>
+      </a>
+
+      <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-text">Dark</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I'm Althia.</p>
+          <h1 id="hero-title">Althia Grace P. Gimarino</h1>
+          <p class="role-line">
+            <span class="typing-text" aria-live="polite"></span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+          <p class="tagline">I build people-first technology that makes everyday life simpler.</p>
+          <p class="hero-intro">
+            I am a third-year Bachelor of Science in Computer Science student at the University of Mindanao - Main, developing responsive web systems and user-focused digital solutions for real communities and organizations.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="assets/resume/gimarino-resume.png" download>Download Resume</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img src="assets/images/profile.png" alt="Portrait of Althia Grace P. Gimarino" data-fallback-label="AG">
+          </div>
+          <div class="hero-status" aria-label="Current focus">
+            <span></span>
+            Building web systems with care
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About Me</p>
+        <h2 id="about-title">A developer shaped by people-centered problems.</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p>
+            I am a third-year Computer Science student who enjoys turning real workflows into clear, useful digital systems. My work is rooted in full-stack and frontend development, with a focus on interfaces that are responsive, practical, and easy for people to use.
+          </p>
+          <p>
+            I value communication, adaptability, problem-solving, time management, and a willingness to keep learning. Whether I am building for cooperatives, city offices, media teams, or health-focused research, I care about technology that makes everyday tasks simpler and more humane.
+          </p>
+        </div>
+        <div class="info-cards reveal">
+          <article class="info-card">
+            <span>01</span>
+            <h3>Based in</h3>
+            <p>Panabo City, Philippines</p>
+          </article>
+          <article class="info-card">
+            <span>02</span>
+            <h3>University</h3>
+            <p>University of Mindanao - Main</p>
+          </article>
+          <article class="info-card">
+            <span>03</span>
+            <h3>Graduation</h3>
+            <p>Expected 2027</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">Tools I use to design, build, and ship systems.</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-group reveal">
+          <h3>Frontend</h3>
+          <div class="skill-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Tailwind CSS</span>
+          </div>
+        </article>
+        <article class="skill-group reveal">
+          <h3>Backend</h3>
+          <div class="skill-list">
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>Python</span>
+            <span>Java</span>
+          </div>
+        </article>
+        <article class="skill-group reveal">
+          <h3>Database and Tools</h3>
+          <div class="skill-list">
+            <span>MySQL</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Figma</span>
+            <span>Label Studio</span>
+            <span>Maven</span>
+            <span>JavaFX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2 id="projects-title">Selected systems and applied research.</h2>
+      </div>
+      <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience and Activities</p>
+        <h2 id="experience-title">Learning through work, service, and advocacy.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">October 2024 - January 2025</p>
+            <h3>Java Programming Intern</h3>
+            <p class="timeline-org">CodeAlpha</p>
+            <ul>
+              <li>Developed a library management system using Maven.</li>
+              <li>Built a file management application using JavaFX.</li>
+              <li>Created a Java-based kiosk system for a coffee shop.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">2024</p>
+            <h3>CSG Logistics Member</h3>
+            <p class="timeline-org">Student activities support</p>
+            <ul>
+              <li>Assisted with logistics during CSG activities.</li>
+              <li>Helped students with questions and concerns.</li>
+              <li>Supported activity coordination and student assistance.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">2024</p>
+            <h3>PANTAY PH Member / Davao Representative</h3>
+            <p class="timeline-org">Advocacy and community work</p>
+            <ul>
+              <li>Represented Davao in PANTAY initiatives.</li>
+              <li>Participated in advocacy workshops.</li>
+              <li>Supported gender equality, human rights, nondiscrimination, and safe spaces.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section education" id="education" aria-labelledby="education-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education</p>
+        <h2 id="education-title">Academic foundation.</h2>
+      </div>
+      <article class="education-card reveal">
+        <p class="timeline-date">2023 - Expected 2027</p>
+        <h3>Bachelor of Science in Computer Science</h3>
+        <p>University of Mindanao - Main</p>
+      </article>
+    </section>
+
+    <section class="section seminars" id="seminars" aria-labelledby="seminars-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Seminars and Memberships</p>
+        <h2 id="seminars-title">Professional preparation and advocacy involvement.</h2>
+      </div>
+      <div class="seminar-grid">
+        <article class="seminar-card reveal">
+          <p class="timeline-date">University of Mindanao, June 2026</p>
+          <h3>Internship Seminars</h3>
+          <ul>
+            <li>Office Etiquette</li>
+            <li>Work Ethics</li>
+            <li>Gender and Sexual Harassment Awareness</li>
+            <li>Mental Hygiene</li>
+          </ul>
+        </article>
+        <article class="seminar-card reveal">
+          <p class="timeline-date">2024</p>
+          <h3>Advocacy Workshops</h3>
+          <ul>
+            <li>Gender Equality</li>
+            <li>HIV/AIDS Awareness</li>
+            <li>Other youth advocacy and inclusion workshops</li>
+          </ul>
+        </article>
+        <article class="seminar-card reveal">
+          <p class="timeline-date">Membership</p>
+          <h3>Community Roles</h3>
+          <ul>
+            <li>Official Member, PANTAY - Davao Region</li>
+            <li>CSG Logistics Member</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let's build something useful.</h2>
+      </div>
+      <div class="contact-layout">
+        <address class="contact-details reveal">
+          <a href="mailto:gimarinoalthiagrace@gmail.com"><span>Email</span>gimarinoalthiagrace@gmail.com</a>
+          <a href="tel:+639945887546"><span>Phone</span>09945887546</a>
+          <p><span>Location</span>Panabo City, Philippines</p>
+          <a href="https://github.com/Althia2004" target="_blank" rel="noopener noreferrer"><span>GitHub</span>github.com/Althia2004</a>
+          <a href="https://www.linkedin.com/in/althia-grace-gimarino-81bbb832a/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>Althia Grace Gimarino</a>
+        </address>
+
+        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <!-- Replace YOUR_FORM_ID in the action URL above with your actual Formspree form ID. -->
+          <div class="form-grid">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+          </div>
+          <label>
+            Subject
+            <input type="text" name="subject" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Submit Message</button>
+            <a class="btn secondary" href="mailto:gimarinoalthiagrace@gmail.com">Email Me Directly</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed and built by Althia Grace P. Gimarino &copy; <span id="year"></span></p>
+    <div class="footer-links">
+      <a href="https://github.com/Althia2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/althia-grace-gimarino-81bbb832a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:gimarinoalthiagrace@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <div class="gallery-modal" id="gallery-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" aria-label="Close gallery" data-close-modal>&times;</button>
+      <div class="modal-header">
+        <p class="eyebrow">Project Gallery</p>
+        <h2 id="modal-title">Project screenshots</h2>
+        <p id="modal-counter">1 / 1</p>
+      </div>
+      <div class="modal-image-wrap">
+        <button class="modal-nav prev" type="button" aria-label="Previous image">&larr;</button>
+        <img id="modal-image" src="" alt="">
+        <div class="image-placeholder modal-placeholder" id="modal-placeholder" hidden></div>
+        <button class="modal-nav next" type="button" aria-label="Next image">&rarr;</button>
+      </div>
+      <div class="modal-thumbs" id="modal-thumbs" aria-label="Gallery thumbnails"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
